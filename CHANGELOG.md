@@ -5,6 +5,19 @@ Formato: `fecha — sección — descripción del cambio — solicitado por`
 
 ---
 
+## v2.8 — Temporada navideña y video hero desktop
+
+**2026-12-08**
+- Hero — Agregado el video desktop `HeroeDesktop.mp4`, que el HTML ya referenciaba desde v2.7: recortadas las franjas negras (86px arriba y abajo), 1920px de ancho, sin audio y con faststart — Solicitado por: Steven
+- Temporada — Nueva sección `#temporada` entre hero y galería: foto del árbol con el logo (desktop) o close-up del logo con gorro (móvil), título "Este diciembre, llegá impecable a las fiestas" y CTA a Puntia — Solicitado por: Steven
+- Temporada — Logo navideño (`img/navidad/logo-navidad.png`) en nav, menú móvil y footer — Solicitado por: Steven
+- Temporada — Todo lo navideño se revierte solo desde el 2027-01-07 (`data-hasta`): la sección se elimina y los logos vuelven a `logoActualizado.png` — Solicitado por: Steven
+- Analytics — Clicks de reserva desde la sección de temporada se registran con `link_location: temporada` — Solicitado por: Steven
+- Imágenes — Fotos navideñas optimizadas en `img/navidad/` (130–300 KB); `logoActualizado.png` reducido a 256px (1.2 MB → 56 KB) — Solicitado por: Steven
+- Menú móvil — Pasa del logo anterior (`logo.png`) al logo actual — Solicitado por: Steven
+
+---
+
 ## v2.7 — Nueva identidad: paleta carbón/pizarra y tipografía minimalista
 
 **2026-12-08**

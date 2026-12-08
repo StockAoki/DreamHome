@@ -46,6 +46,14 @@ document.addEventListener('keydown', (e) => {
 });
 
 /* ── SCROLL REVEAL ─────────────────────────────────────── */
+/* ── TEMPORADA — al pasar la fecha de data-hasta: las imágenes con
+   data-src-normal vuelven a su versión normal; el resto se elimina ── */
+document.querySelectorAll('[data-hasta]').forEach(el => {
+  if (new Date() < new Date(el.dataset.hasta + 'T00:00:00')) return;
+  if (el.dataset.srcNormal) el.src = el.dataset.srcNormal;
+  else el.remove();
+});
+
 const reveals  = document.querySelectorAll('.reveal');
 const observer = new IntersectionObserver(entries => {
   entries.forEach(entry => {
@@ -224,6 +232,7 @@ function trackLocation(el) {
   if (el.closest('#mobile-menu'))    return 'menu_movil';
   if (el.closest('nav'))             return 'nav';
   if (el.closest('#productos'))      return 'productos';
+  if (el.closest('#temporada'))      return 'temporada';
   return 'otro';
 }
 

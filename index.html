@@ -88,7 +88,7 @@
   <!-- NAV -->
   <nav id="navbar">
     <a href="#" class="nav-logo" aria-label="Ir al inicio" onclick="window.scrollTo({top:0,behavior:'smooth'}); return false;">
-      <img src="img/logoActualizado.png" alt="Dream Home Logo" />
+      <img src="img/navidad/logo-navidad.png" data-hasta="2027-01-07" data-src-normal="img/logoActualizado.png" alt="Dream Home Logo" />
     </a>
     <ul class="nav-links">
       <li><a href="#galeria">La Experiencia</a></li>
@@ -108,7 +108,7 @@
   <div class="mobile-panel">
     
     <div class="mobile-header">
-      <img src="img/logo.png" alt="Dream Home" class="mobile-logo" />
+      <img src="img/navidad/logo-navidad.png" data-hasta="2027-01-07" data-src-normal="img/logoActualizado.png" alt="Dream Home" class="mobile-logo" />
       <button class="menu-close" id="menu-close">
         <span></span>
         <span></span>
@@ -184,6 +184,22 @@
       <span>Scroll</span>
     </div>
   </section>
+
+<!-- TEMPORADA NAVIDEÑA — se oculta sola desde data-hasta (main.js). Para quitarla antes, borrar esta sección. -->
+<section id="temporada" data-hasta="2027-01-07">
+  <div class="temporada-media reveal">
+    <picture>
+      <source media="(max-width: 600px)" srcset="img/navidad/navidad-logo.jpg" />
+      <img src="img/navidad/navidad-arbol.jpg" alt="Árbol de Navidad junto al logo iluminado de Dream Home" loading="lazy" width="900" height="1650" />
+    </picture>
+  </div>
+  <div class="temporada-content">
+    <p class="section-label reveal">Temporada navideña</p>
+    <h2 class="section-title reveal reveal-delay-1">Este diciembre,<br/><em class="nowrap">llegá impecable</em> a las fiestas</h2>
+    <p class="section-sub reveal reveal-delay-2">Las fechas de fin de año se llenan rápido. Reservá con tiempo y asegurá tu espacio.</p>
+    <a href="https://app.puntia.app/booking/dream-home" target="_blank" rel="noopener noreferrer" class="btn-primary reveal reveal-delay-3">Reservar cita</a>
+  </div>
+</section>
 
 <!-- GALERÍA -->
 <section id="galeria">
@@ -575,7 +591,7 @@
   <footer>
     <div class="footer-col footer-brand">
       <div class="footer-logo">
-        <img src="img/logoActualizado.png" alt="Dream Home" />
+        <img src="img/navidad/logo-navidad.png" data-hasta="2027-01-07" data-src-normal="img/logoActualizado.png" alt="Dream Home" />
       </div>
       <div class="footer-tagline">"Donde cada corte<br/>cuenta una historia."</div>
     </div>
