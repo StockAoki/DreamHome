@@ -5,6 +5,20 @@ Formato: `fecha — sección — descripción del cambio — solicitado por`
 
 ---
 
+## v2.7 — Nueva identidad: paleta carbón/pizarra y tipografía minimalista
+
+**2026-12-08**
+- Hero — Nuevo video móvil `HeroeActualizado.mp4`, convertido de HDR (HLG, 10 bits) a SDR 8 bits H.264 720×1280 con mapeo de tonos, sin audio y con faststart, para que se reproduzca en iOS y Android — Solicitado por: Steven
+- Nav — Logo actualizado (`logoActualizado.png`) y altura de 52px a 62px — Solicitado por: Steven
+- Footer — Corregida la ruta del logo (`logoactualizado.png` → `logoActualizado.png`), que fallaba en servidores que distinguen mayúsculas — Solicitado por: Steven
+- Global — Nueva paleta basada en el local y la insignia: carbón `#0d0e10`, grafito `#1b1d21`, pizarra `#2c3038` (nueva), plata cálida `#ddd4cd`, gris piedra `#9aa0a8`, latón `#946e38` (nueva). Se mantiene el dorado `#c8a96e` como único acento — Solicitado por: Steven
+- Global — Grises escritos directo en el CSS reemplazados por variables; `theme_color` y `background_color` del manifest actualizados — Solicitado por: Steven
+- Hero — Eliminado el brillo dorado decorativo (`.hero-bg`), el div vacío `.hero-lines` y la línea de scroll en dorado; eliminado CSS sin uso (`.hero-video-placeholder`, `.placeholder-label`) y un `.hero-video-overlay` duplicado — Solicitado por: Steven
+- Tipografía — Eliminada Cormorant Garamond: subtítulos pasan a Montserrat 300 sin cursiva con tamaños ajustados; reseñas en Playfair Display cursiva — Solicitado por: Steven
+- Tipografía — Eyebrows y labels de sección pasan de dorado a gris piedra; el dorado queda en CTAs y `<em>` de títulos — Solicitado por: Steven
+
+---
+
 ## v2.6 — Equipo: nuevo orden y textos
 
 **2026-11-07**
